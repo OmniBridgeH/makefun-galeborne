@@ -1,0 +1,6 @@
+[
+  { "name": "1-broadside.jpg", "query": "?shot=broadside&seed=7" },
+  { "name": "2-chart.jpg", "query": "?shot=chart&seed=7" },
+  { "name": "3-port.jpg", "query": "?shot=port&seed=7" },
+  { "name": "4-storm.jpg", "query": "?shot=storm&seed=7" }
+]
